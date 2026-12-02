@@ -49,7 +49,7 @@ Strapi / API integration is intentionally deferred to a later version.
 ### Install & run
 
 ```bash
-npm install
+npm ci
 npm run dev
 ```
 
@@ -129,7 +129,7 @@ Categories currently used: `Indoor`, `Low Light`, `Pet Friendly`, `Beginner Frie
 
 Before calling a release ready:
 
-- [ ] `npm install` completes successfully
+- [ ] `npm ci` completes successfully
 - [ ] `npm run typecheck` passes
 - [ ] `npm run build` passes
 - [ ] `npm run test:e2e` passes in CI
